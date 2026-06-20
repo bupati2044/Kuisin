@@ -1,0 +1,6 @@
+{
+  "name": "KuisIn",
+  "description": "An AI-powered quiz generator for students or lecturers to generate interactive quizzes from study materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
